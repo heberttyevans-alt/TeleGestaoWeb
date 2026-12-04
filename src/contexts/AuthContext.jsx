@@ -7,8 +7,8 @@ export function AuthProvider({ children }) {
     const [token, setToken] = useState(() => localStorage.getItem('token'));
 
     async function entrar(email, senha) {
-        const novoToken = await loginApi(email, senha);
-        localStorage.getItem('token', novoToken);
+        const novoToken = await LoginApi(email, senha);
+        localStorage.setItem('token', novoToken);
         setToken(novoToken);
     }
 
@@ -25,5 +25,5 @@ export function AuthProvider({ children }) {
 }
 
 export function useAuth() {
-    return useContext(AuthContex);
+    return useContext(AuthContext);
 }
