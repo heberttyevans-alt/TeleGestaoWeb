@@ -94,7 +94,7 @@ export const verificarSaudeApi = () => api.get("/api/health");
 
 // --- Autenticação (/api/auth) ---
 export const login = (email, senha) =>
-    api.post("/api/auth/login", { email, senha });
+    api.post("/api/auth/login-admin", { email, senha });
 
 export const obterPerfil = () => api.get("/api/auth/me");
 

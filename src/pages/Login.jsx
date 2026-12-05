@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Navigate, useNavigate } from "react-router-dom";
-import { useAuth } from "../contexts/AuthContext";
+import { useAuth } from "../contexts/authContextState";
 
 // Quando definir suas imagens em src/assets/, basta importar aqui e trocar o null:
 // import logoImg from "../assets/logo.png";
