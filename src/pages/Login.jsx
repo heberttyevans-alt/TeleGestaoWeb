@@ -1,12 +1,13 @@
 import { useState } from "react";
 import { Navigate, useNavigate } from "react-router-dom";
 import { useAuth } from "../contexts/authContextState";
-
+import imagemLateral from '../assets/telegestao-imagem-institucional.png';
+import imagemLogo from '../assets/telegestao-logo-transparente.png';
 // Quando definir suas imagens em src/assets/, basta importar aqui e trocar o null:
 // import logoImg from "../assets/logo.png";
 // import bannerImg from "../assets/banner-login.png";
-const LOGO_IMAGEM = null;
-const IMAGEM_LATERAL = null;
+const LOGO_IMAGEM = imagemLogo;
+const IMAGEM_LATERAL = imagemLateral;
 
 export default function Login() {
     const navigate = useNavigate();
