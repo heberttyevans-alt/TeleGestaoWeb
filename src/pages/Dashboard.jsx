@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { obterDashboard } from '../services/Api'
+import { obterDashboard } from '../services/api.js'
 
 const metricas = [
   {
@@ -139,13 +139,13 @@ export default function Dashboard() {
 
         <div className="flex flex-wrap gap-2">
           <Link
-            to="/clientes/novo"
+            to="/cadastro-clientes"
             className="rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50"
           >
             Cadastrar cliente
           </Link>
           <Link
-            to="/usuarios/novo"
+            to="/cadastro-usuarios"
             className="rounded-lg bg-[#1B313F] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#12222D]"
           >
             Cadastrar usuário

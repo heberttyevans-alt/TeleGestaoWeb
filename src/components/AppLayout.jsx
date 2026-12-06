@@ -5,6 +5,7 @@ const links = [
   { to: '/', label: 'Dashboard', end: true },
   { to: '/cadastro-clientes', label: 'Cadastrar cliente' },
   { to: '/cadastro-usuarios', label: 'Cadastrar usuário' },
+  { to: '/ordens-servico', label: 'Ordens de serviço'},
 ]
 
 export default function AppLayout() {
