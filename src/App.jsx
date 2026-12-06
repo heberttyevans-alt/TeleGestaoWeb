@@ -3,7 +3,7 @@ import Dashboard from './pages/Dashboard.jsx'
 import Login from './pages/Login.jsx'
 import PrivateRoute from './components/PrivateRoute.jsx'
 import AppLayout from './components/AppLayout.jsx'
-import CadastroCliente from './pages/CadastroClientes.jsx'
+import CriarCliente from './pages/CriarClientes.jsx'
 import CadastroUsuarios from './pages/CadastroUsuarios.jsx'
 
 function App() {
@@ -12,7 +12,7 @@ function App() {
       <Routes>
         <Route path="/login" element={<Login />} />
         <Route element={<PrivateRoute><AppLayout /></PrivateRoute>}>
-          <Route path="/cadastro-clientes" element={<CadastroCliente />} />
+          <Route path="/cadastro-clientes" element={<CriarCliente />} />
           <Route path="/cadastro-usuarios" element={<CadastroUsuarios />} />
           <Route path="/" element={<Dashboard />}/>
         </Route>

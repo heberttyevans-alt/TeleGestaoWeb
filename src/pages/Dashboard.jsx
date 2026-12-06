@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { obterDashboard } from '../services/api'
+import { obterDashboard } from '../services/Api'
 
 const metricas = [
   {
